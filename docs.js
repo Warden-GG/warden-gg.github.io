@@ -19,7 +19,14 @@
     { route: 'overwatch-display', title: 'Visuals and display' },
     { route: 'overwatch-settings', title: 'Settings and profiles' },
   ];
-  const zhGuides = [wow[0], ...launcher];
+  const deadlock = [
+    { route: 'deadlock', title: 'Deadlock overview', zh: 'Deadlock 概览' },
+    { route: 'deadlock-setup', title: 'First steps & calibration', zh: 'Deadlock 首次设置' },
+    { route: 'deadlock-hero-schemes', title: 'Hero schemes & Auto-Skills' },
+    { route: 'deadlock-display', title: 'Visuals, Minimap & Behaviour' },
+    { route: 'deadlock-settings', title: 'Settings, Appearance & Troubleshooting' },
+  ];
+  const zhGuides = [wow[0], ...launcher, deadlock[0], deadlock[1]];
   const launcherRoutes = new Set(launcher.map(g => g.route));
   const legacyWowTroubleshootingIds = new Set([
     'error-430-no-script-location-set',
@@ -216,7 +223,8 @@
     const chinese = route === 'zh' || route.startsWith('zh/');
     const path = chinese ? route.replace(/^zh\/?/, '') : route;
     let product = 'home';
-    if (path.split('-')[0] === 'overwatch') product = 'overwatch';
+    if (path === 'deadlock' || path.startsWith('deadlock-')) product = 'deadlock';
+    else if (path.split('-')[0] === 'overwatch') product = 'overwatch';
     else if (launcherRoutes.has(path)) product = 'launcher';
     else if (path === 'wow' || path.startsWith('wow-') || chinese) product = 'wow';
     return { product, chinese, path };
@@ -259,6 +267,7 @@
       else tab.removeAttribute('aria-current');
       if (tab.dataset.product === 'launcher') tab.href = chinese ? '#/zh/getting-started' : '#/getting-started';
       if (tab.dataset.product === 'wow') tab.href = chinese ? '#/zh/' : '#/wow';
+      if (tab.dataset.product === 'deadlock') tab.href = chinese ? '#/zh/deadlock' : '#/deadlock';
     });
     language.lang = chinese ? 'en' : 'zh-CN';
     language.textContent = chinese ? 'English' : '简体中文';
@@ -274,6 +283,7 @@
     guideNav.append(navigationGroup(chinese ? '启动器与电脑设置' : 'Launcher & PC Setup', launcher, state, chinese));
     guideNav.append(navigationGroup(chinese ? '魔兽世界' : 'World of Warcraft', wow, state, chinese));
     guideNav.append(navigationGroup('Overwatch 2', overwatch, state, false));
+    guideNav.append(navigationGroup('Deadlock', deadlock, state, chinese));
   }
 
   function updateArticle(article, state) {
@@ -287,9 +297,14 @@
       item.href = '#/' + item.getAttribute('href').slice(0, -3);
     });
 
-    const pages = state.product === 'overwatch' ? overwatch : (state.product === 'launcher' ? launcher : wow);
+    const pages = state.product === 'deadlock'
+      ? deadlock
+      : state.product === 'overwatch'
+        ? overwatch
+        : (state.product === 'launcher' ? launcher : wow);
     const current = pages.findIndex(page => page.route === state.path);
     const productName =
+      state.product === 'deadlock' ? 'Deadlock' :
       state.product === 'overwatch' ? 'Overwatch 2' :
       state.product === 'launcher' ? (state.chinese ? '启动器与电脑设置' : 'Launcher & PC Setup') :
       (state.chinese ? '魔兽世界' : 'World of Warcraft');
@@ -378,6 +393,7 @@
       ...launcher.map(guide => ({ ...guide, label: 'Launcher & PC Setup' })),
       ...wow.map(guide => ({ ...guide, label: 'World of Warcraft' })),
       ...overwatch.map(guide => ({ ...guide, label: 'Overwatch 2' })),
+      ...deadlock.map(guide => ({ ...guide, label: 'Deadlock' })),
       ...(chinese ? zhGuides.map(guide => ({
         ...guide, chinese: true, title: guide.zh, label: '中文文档',
         file: guide.zhFile || 'zh/' + guide.route + '.md',

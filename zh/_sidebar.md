@@ -22,3 +22,7 @@
   - [注入失败](zh/troubleshooting.md#注入失败：请重试)
   - [旋转技能未加载](zh/troubleshooting.md#旋转技能未加载)
   - [不支持的版本](zh/troubleshooting.md#不支持的魔兽世界版本)
+
+- **Deadlock（死锁）**
+  - [Deadlock 概览](zh/deadlock.md)
+  - [Deadlock 首次设置](zh/deadlock-setup.md)

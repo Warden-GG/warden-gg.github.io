@@ -1,8 +1,10 @@
 # Launcher Troubleshooting
 
-These fixes apply to the **WardenGG Launcher** across both **World of Warcraft** and **Overwatch 2**. Work through the relevant section below before opening a ticket in **#support** on Discord.
+These fixes apply to the **WardenGG Launcher** across **World of Warcraft**, **Overwatch 2**, and **Deadlock**. Work through the relevant section below before opening a ticket in **#support** on Discord.
 
-> Looking for WoW-only issues (Error 430 script location, leftover `wow.exe`, missing rotations, or `product.db` / Unsupported WoW Version)? See [WoW Troubleshooting](wow-troubleshooting.md).
+> Looking for WoW-only issues? See [WoW Troubleshooting](wow-troubleshooting.md).
+>
+> Looking for Deadlock-specific checks (Steam Overlay `gameoverlayrenderer64.dll`, DX11 vs Vulkan, or sensitivity scaling)? See [Deadlock Troubleshooting](deadlock-settings.md#deadlock-troubleshooting-checklist).
 
 ---
 
@@ -53,7 +55,7 @@ Verify all three of the following on your PC:
 The WardenGG Launcher could not reach the authentication server.
 
 - Check **#news** on Discord to confirm servers are online.
-- **CN users:** a VPN, firewall, or regional route may be interfering. Try toggling your VPN or switching nodes.
+- **CN users:** Mainland China traffic connects directly through Hong Kong routing with no VPN needed — turn OFF conflicting VPNs or third-party proxy adapters and retry.
 - Check that Windows Firewall or antivirus software is not blocking the launcher.
 - If servers are confirmed up and the issue persists, open a ticket in **#support**.
 
@@ -63,7 +65,7 @@ The WardenGG Launcher could not reach the authentication server.
 
 To help support resolve your issue quickly, include:
 
-1. **Game:** `World of Warcraft` or `Overwatch 2`.
+1. **Game:** `World of Warcraft`, `Overwatch 2`, or `Deadlock`.
 2. **Windows version:** run `winver` (for example Windows 11 Pro 24H2).
 3. **Exact error message or screenshot:** crop private account details and local paths before sharing.
 

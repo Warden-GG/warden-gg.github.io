@@ -1,6 +1,6 @@
 # 故障排查
 
-在开启工单前，请先查阅以下相关内容。如仍无法解决，请在 Discord 的 **#support** 频道开启工单。
+在开启工单前，请先查阅以下相关内容（如游玩 Deadlock 请同时查阅 [Deadlock 首次设置与常见排查](zh/deadlock-setup.md#deadlock-常见问题速查)）。如仍无法解决，请在官网 **CN Hub** 提交中文工单，或在 Discord 的 **#support** 频道开启工单。
 
 ---
 
@@ -82,7 +82,7 @@ Remove-Item -Path "C:\Windows\System32\CodeIntegrity\driversipolicy.p7b" -Force 
 启动器无法连接到验证服务器。
 
 - 检查 Discord 的 **#news** 频道，服务器可能正在维护
-- **国服用户：** VPN、防火墙或地区封锁可能造成干扰，尝试切换或关闭 VPN
+- **国服用户：** 中国大陆已开启香港节点直连，**无需开启 VPN 或欧洲代理**；如果挂了第三方 VPN / TUN 虚拟网卡反而可能导致超时，请先关闭或切换节点重试
 - 检查防火墙或杀毒软件是否拦截了启动器
 - 如果确认服务器正常但问题仍然存在，请在 **#support** 提交工单
 

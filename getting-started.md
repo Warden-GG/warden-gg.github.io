@@ -1,24 +1,24 @@
 # Getting Started
 
-This guide covers shared Windows setup and launching **WardenGG** for **both World of Warcraft and Overwatch 2**. System requirements and PC preparations (TPM 2.0, Defender/AV, Vulnerable Driver Blocklist, HVCI, and Secure Boot) are identical for both games up through starting the WardenGG Launcher.
+This guide covers shared Windows setup and launching **WardenGG** across **World of Warcraft**, **Overwatch 2**, and **Deadlock**. System requirements and PC preparations (TPM 2.0, Defender/AV, Vulnerable Driver Blocklist, HVCI, and Secure Boot) are identical for all three games up through starting the WardenGG Launcher.
 
 ## Requirements
 
-> **TPM 2.0 is required for both WoW and Overwatch 2**
+> **TPM 2.0 is required for WoW, Overwatch 2, and Deadlock**
 >
 > You cannot run WardenGG without TPM 2.0 enabled. Follow [Enable TPM 2.0](enable-tpm.md) to verify your PC and find the BIOS setting for your motherboard brand.
 
 Before you begin, make sure your PC meets all of the following:
 
-- **Windows 10 Pro (22H2)** or **Windows 11 Pro (22H2, 24H2, or 25H2)**. Windows Home and other editions are not supported.
+- **Windows 10 Pro (22H2)** or **Windows 11 Pro (22H2 to 26H2)**. Windows Home and other editions are not supported.
 - **TPM 2.0** enabled in BIOS/UEFI.
-- **World of Warcraft** (Retail, Classic MoP, or WoW Forever Beta) and/or **Overwatch 2**.
+- **World of Warcraft** (Retail, Classic MoP, or WoW Forever Beta), **Overwatch 2**, and/or **Deadlock** (via Steam with Steam Overlay enabled &amp; DirectX 11).
 - **WardenGG Launcher** downloaded from your User Dashboard.
 - Run the launcher as **Administrator**.
 
 ## Preparations
 
-Complete every step below **before** launching World of Warcraft or Overwatch 2 with WardenGG. These steps are the same for both games.
+Complete every step below **before** launching World of Warcraft, Overwatch 2, or Deadlock with WardenGG. These steps are the same for all three games.
 
 ### Step 1 - Download Defender Control
 
@@ -60,7 +60,7 @@ Run the Hyper-V script or `SystemChecker.exe` from Discord.
 2. Enter your UEFI/BIOS settings.
 3. Locate and disable **Secure Boot**.
 
-> Disable overlays before launching (Nvidia Overlay, Xbox Game Bar, Discord Overlay, Medal.tv).
+> Disable third-party overlays before launching (Nvidia Overlay, Xbox Game Bar, Discord Overlay, Medal.tv, RTSS). If playing **Deadlock**, keep **Steam In-Game Overlay enabled** because WGG Deadlock uses the Steam DX11 Present hook.
 
 Once all preparation steps above are complete, continue to installation and launch below.
 
@@ -68,13 +68,13 @@ Once all preparation steps above are complete, continue to installation and laun
 
 ## Install and Launch
 
-> **Playing Overwatch 2?**
+> **Playing Overwatch 2 or Deadlock?**
 >
-> Script folders and `.wgg` / `.lua` script files are for **World of Warcraft only**. Overwatch 2 does not use script files. Download the launcher in **Step 2**, skip Steps 1 and 3, and continue directly at **Step 4**.
+> Script folders and `.wgg` / `.lua` script files are for **World of Warcraft only**. Overwatch 2 and Deadlock do not use manual script files. Download the launcher in **Step 2**, skip Steps 1 and 3, and continue directly at **Step 4**.
 
 ### Step 1 - Set Your Script Location (World of Warcraft Only)
 
-*Skip this step if you only play Overwatch 2.*
+*Skip this step if you play Overwatch 2 or Deadlock only.*
 
 Go to **User Dashboard > Settings > Script Location**, enter your local script folder path using forward slashes only (for example `C:/Users/Alex/Documents/Scripts`), and click **Save**. Full rules and script toggling instructions are in [Scripts & Management](wow-scripts.md).
 
@@ -82,21 +82,21 @@ Go to **User Dashboard > Settings > Script Location**, enter your local script f
 
 Go to **User Dashboard > Downloads** and download:
 
-- **WardenGG Launcher** (required for both World of Warcraft and Overwatch 2)
+- **WardenGG Launcher** (required for WoW, Overwatch 2, and Deadlock)
 - Your script archive *(World of Warcraft only)*
 
 ### Step 3 - Place Script Files (World of Warcraft Only)
 
-*Skip this step if you only play Overwatch 2.*
+*Skip this step if you play Overwatch 2 or Deadlock only.*
 
 - Save the **WardenGG Launcher** anywhere on your PC.
 - Extract your WoW scripts into your Step 1 script folder so files starting with an underscore (`_your-script.wgg`) sit directly inside it. See [Scripts & Management](wow-scripts.md) for `_` prefix rules, `.wggBAK` disabling, and `F3` reloads.
 
-### Step 4 - Run the WardenGG Launcher (WoW & Overwatch 2)
+### Step 4 - Run the WardenGG Launcher (WoW, Overwatch 2 &amp; Deadlock)
 
 1. Right-click the **WardenGG Launcher** and select **Run as Administrator**.
 2. Sign in with your registered WGG account.
-3. Select **World of Warcraft** or **Overwatch 2** in the launcher and press **Launch / Inject**.
+3. Select **World of Warcraft**, **Overwatch 2**, or **Deadlock** in the launcher and press **Launch / Inject**.
 
 ### Step 5 - Launch Your Game
 
@@ -117,10 +117,20 @@ Full WoW launch checklist: [Launching WoW](wow-launch.md).
 
 Illustrated walkthrough with screenshots: [Overwatch 2 First Steps](overwatch-setup.md).
 
+#### Deadlock
+
+1. Before launching with WGG the first time, confirm **Enable the Steam Overlay while in-game** is turned **ON** (Steam > Settings > In Game AND Deadlock Properties > General). Set Deadlock Video Settings to **DirectX 11 (DX11)** (remove `-vulkan` if used), **Display Mode: Borderless Window**, and **V-Sync: OFF**, note your in-game sensitivity, then **close Deadlock completely**.
+2. In the WardenGG Launcher, select **Deadlock**, press **Launch**, wait for **"Waiting for Deadlock window..."**, then start Deadlock from Steam.
+3. Enter **Hideout** or **Hero Sandbox**, and press **INSERT** (`Menu Button = INSERT`) to open or hide the menu.
+4. Pick a preset (`Legit (Base)`, `Semi-Legit (Base)`, or `Rage (Base)`), optionally switch UI language under **Advanced > Appearance** (`English`, `Deutsch`, or `简体中文`), and match **In-Game Sensitivity** under **Global > Behaviour > Mouse Sensitivity &amp; Calibration**.
+
+Illustrated walkthrough with screenshots: [Deadlock First Steps](deadlock-setup.md).
+
 ---
 
 ## Need Help?
 
 - Launcher-wide errors (Error 264, Driver Loading Failed, server connection): [Launcher Troubleshooting](troubleshooting.md).
 - World of Warcraft errors (Error 430, `wow.exe`, rotations, client versions): [WoW Troubleshooting](wow-troubleshooting.md).
+- Deadlock errors (Steam Overlay / DX11 hook, Pipe Status, sensitivity scaling): [Deadlock Settings &amp; Troubleshooting](deadlock-settings.md#deadlock-troubleshooting-checklist).
 - Still stuck? Open a ticket in **#support** on Discord with your game, Windows version, and exact error message.

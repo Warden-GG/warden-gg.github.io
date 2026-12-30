@@ -34,6 +34,12 @@ body[data-product="overwatch"] {
   --line-cobalt: rgba(244, 157, 82, .30);
 }
 
+body[data-product="deadlock"] {
+  --accent: #7be0c3;
+  --accent-bg: rgba(45, 200, 155, .14);
+  --line-cobalt: rgba(94, 224, 184, .30);
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { scrollbar-width: thin; scroll-behavior: smooth; }
@@ -524,7 +530,7 @@ a:hover { color: #ffffff; }
 
 .product-directory {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 16px;
   margin: 0 0 2.2rem;
 }
@@ -547,6 +553,10 @@ a:hover { color: #ffffff; }
   border-color: rgba(244, 157, 82, .48);
   box-shadow: 0 20px 48px -18px rgba(244, 157, 82, .24);
 }
+.product-card--dl:hover {
+  border-color: rgba(94, 224, 184, .48);
+  box-shadow: 0 20px 48px -18px rgba(45, 200, 155, .24);
+}
 
 .product-card__tag {
   display: inline-flex;
@@ -564,6 +574,11 @@ a:hover { color: #ffffff; }
   border-color: rgba(244, 157, 82, .32);
   background: rgba(244, 157, 82, .14);
   color: #ffd0a6;
+}
+.product-card--dl .product-card__tag {
+  border-color: rgba(94, 224, 184, .32);
+  background: rgba(45, 200, 155, .14);
+  color: #a9f5df;
 }
 
 .markdown-section .product-card h2 {
@@ -759,8 +774,12 @@ a:hover { color: #ffffff; }
   transition: opacity 220ms var(--wgg-motion-ease);
 }
 body[data-product="overwatch"] .reading-progress {
-  background: linear-gradient(90deg, #e07b2a, var(--ow-accent));
+  background: linear-gradient(90deg, #e07b2a, #ffb67d);
   box-shadow: 0 0 12px rgba(244, 157, 82, .5);
+}
+body[data-product="deadlock"] .reading-progress {
+  background: linear-gradient(90deg, #24a883, #7be0c3);
+  box-shadow: 0 0 12px rgba(94, 224, 184, .5);
 }
 .reading-progress[data-visible="true"] { opacity: 1; }
 
@@ -799,6 +818,10 @@ body::after {
     border-color: rgba(244, 157, 82, .45);
     box-shadow: 0 16px 36px -16px rgba(244, 157, 82, .24);
   }
+  body[data-product="deadlock"] .adjacent-guides a:hover {
+    border-color: rgba(94, 224, 184, .45);
+    box-shadow: 0 16px 36px -16px rgba(45, 200, 155, .24);
+  }
   .markdown-section img {
     transition: transform 280ms var(--wgg-motion-ease), border-color 220ms var(--wgg-motion-ease), box-shadow 280ms var(--wgg-motion-ease);
   }
@@ -809,6 +832,9 @@ body::after {
   }
   body[data-product="overwatch"] .markdown-section img:hover {
     border-color: rgba(244, 157, 82, .46);
+  }
+  body[data-product="deadlock"] .markdown-section img:hover {
+    border-color: rgba(94, 224, 184, .46);
   }
 }
 

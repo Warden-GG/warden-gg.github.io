@@ -19,3 +19,10 @@
   - [Skills, Combos and Alerts](overwatch-combos.md)
   - [Visuals and Display](overwatch-display.md)
   - [Settings and Profiles](overwatch-settings.md)
+
+- **Deadlock**
+  - [Deadlock Overview](deadlock.md)
+  - [First Steps & Calibration](deadlock-setup.md)
+  - [Hero Schemes & Auto-Skills](deadlock-hero-schemes.md)
+  - [Visuals, Minimap & Behaviour](deadlock-display.md)
+  - [Settings, Appearance & Troubleshooting](deadlock-settings.md)

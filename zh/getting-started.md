@@ -1,24 +1,24 @@
 # 新手入门
 
-本指南同时适用于 **魔兽世界** (World of Warcraft) 与 **守望先锋 2** (Overwatch 2)。两款游戏的系统要求和电脑准备工作（TPM 2.0、Defender/杀毒软件、易受攻击驱动阻止列表、HVCI、安全启动）在启动 WardenGG 启动器之前完全一致。
+本指南同时适用于 **魔兽世界** (World of Warcraft)、**守望先锋 2** (Overwatch 2) 与 **Deadlock（死锁）**。三款游戏的系统要求和电脑准备工作（TPM 2.0、Defender/杀毒软件、易受攻击驱动阻止列表、HVCI、安全启动）在启动 WardenGG 启动器之前完全一致。
 
 ## 系统要求
 
-> **魔兽世界与守望先锋 2 均必须开启 TPM 2.0**
+> **三款游戏均必须开启 TPM 2.0**
 >
 > 没有 TPM 2.0 将无法使用 WardenGG。查看 [启用 TPM 2.0](zh/enable-tpm.md)，检查电脑并找到对应主板品牌的 BIOS 设置方法。
 
 开始前，请确保您的系统满足以下要求：
 
-- **Windows 10 专业版（Pro，22H2）** 或 **Windows 11 专业版（Pro，22H2、24H2 或 25H2）**。家庭版（Home）及其他版本不受支持。
+- **Windows 10 专业版（Pro，22H2）** 或 **Windows 11 专业版（Pro，22H2–26H2）**。家庭版（Home）及其他版本不受支持。
 - 已开启 **TPM 2.0**。
-- 魔兽世界（正式服 / 怀旧服 MoP / Forever）和/或 守望先锋 2。
+- 魔兽世界（正式服 / 怀旧服 MoP / Forever）、守望先锋 2 和/或 Deadlock（通过 Steam 启动并保留 Steam 覆盖层与 DX11）。
 - 从控制台下载的 **WardenGG 启动器**。
 - 所有启动程序必须以**管理员身份**运行。
 
 ## 准备工作
 
-在安装或启动任何程序之前，请完成以下所有步骤（魔兽世界与守望先锋 2 通用）。
+在安装或启动任何程序之前，请完成以下所有步骤（魔兽世界、守望先锋 2 与 Deadlock 通用）。
 
 ### 第一步 - 下载 Defender Control
 
@@ -60,7 +60,7 @@ reg add HKLM\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEn
 2. 进入 UEFI/BIOS 设置。
 3. 找到并禁用 **安全启动** (Secure Boot)。
 
-> 启动前请关闭所有游戏覆盖层（Nvidia Overlay、Xbox Game Bar、Discord 覆盖层、Medal.tv）。
+> 启动前请关闭第三方游戏覆盖层（Nvidia Overlay、Xbox Game Bar、Discord 覆盖层、Medal.tv、RTSS）。**如果游玩 Deadlock，请务必保持 Steam 游戏内覆盖层开启**（WGG Deadlock 依赖 Steam DX11 渲染 Hook）。
 
 完成以上所有步骤后，进入安装与启动环节。
 
@@ -68,13 +68,13 @@ reg add HKLM\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEn
 
 ## 安装与启动
 
-> **守望先锋 2 玩家请注意**
+> **守望先锋 2 与 Deadlock 玩家请注意**
 >
-> 脚本文件夹与 `.wgg` / `.lua` 脚本文件**仅限《魔兽世界》使用**，守望先锋 2 不需要任何脚本文件。完成上方准备工作后，在第 2 步下载启动器，跳过第 1 步与第 3 步，直接从**第 4 步**开始。
+> 脚本文件夹与 `.wgg` / `.lua` 脚本文件**仅限《魔兽世界》使用**，守望先锋 2 与 Deadlock 均不需要任何脚本文件。完成上方准备工作后，在第 2 步下载启动器，跳过第 1 步与第 3 步，直接从**第 4 步**开始。
 
 ### 第 1 步 - 设置脚本位置（仅限魔兽世界）
 
-*仅游玩守望先锋 2 可跳过本步骤。*
+*仅游玩守望先锋 2 或 Deadlock 可跳过本步骤。*
 
 登录网站进入 **用户面板 > 设置 > 脚本位置** (User Dashboard > Settings > Script Location)，填写存放 WoW 脚本的完整本地路径（例如 `C:/Users/Alex/Documents/Scripts`）：
 
@@ -89,23 +89,23 @@ reg add HKLM\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEn
 
 进入 **用户面板 > 下载 (User Dashboard > Downloads)** 获取：
 
-- **WardenGG 启动器**（魔兽世界与守望先锋 2 通用）
+- **WardenGG 启动器**（魔兽世界、守望先锋 2 与 Deadlock 通用）
 - 脚本压缩包 *（仅限魔兽世界）*
 
 ### 第 3 步 - 放置脚本文件（仅限魔兽世界）
 
-*仅游玩守望先锋 2 可跳过本步骤。*
+*仅游玩守望先锋 2 或 Deadlock 可跳过本步骤。*
 
 - 将 **WardenGG 启动器** 保存到电脑任意位置。
 - 将 WoW 脚本压缩包解压到**第 1 步设置的脚本位置文件夹**，使 `_your-script.wgg` 直接位于该目录中。
 
 > 解锁器只会加载以下划线（`_`）开头、扩展名为 `.wgg` 或 `.lua` 的文件。多个脚本可同时运行。
 
-### 第 4 步 - 运行启动器（魔兽世界 & 守望先锋 2 通用）
+### 第 4 步 - 运行启动器（WoW / 守望先锋 2 / Deadlock 通用）
 
 1. 右键点击 WardenGG 启动器，选择**以管理员身份运行**。
-2. 使用已注册的 WGG 账号登录。
-3. 选择 **World of Warcraft** 或 **Overwatch 2**，点击 **Launch / Inject**。
+2. 使用已注册的 WGG 账号登录（中国大陆已切换香港直连节点，无需开启 VPN）。
+3. 选择 **World of Warcraft**、**Overwatch 2** 或 **Deadlock**，点击 **Launch / Inject**。
 
 ### 第 5 步 - 启动游戏
 
@@ -125,6 +125,15 @@ reg add HKLM\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEn
 4. 在顶部选择全英雄预设（`Legit` / `Semi-Legit` / `Rage`），进入左下角 **Advanced > Settings > Mouse & Sensitivity**，保持 **Auto-Read from Game** 为**关闭**状态，先点 **Read** 读取灵敏度，再点 **Calibrate** 完成校准。
 
 完整图文教程请查看 [Overwatch 2 First Steps](overwatch-setup.md)。
+
+#### Deadlock（死锁）
+
+1. 首次使用前，先确认 Steam 全局及 Deadlock 游戏属性中均已启用 **在游戏中启用 Steam 叠加层**；打开 Deadlock 视频设置将渲染器设为 **DirectX 11 (DX11)**（移除 `-vulkan` 启动项）、显示模式设为 **无边框窗口** (`Borderless Window`)、关闭 **垂直同步** (`V-Sync OFF`)，记下游戏灵敏度后**完全关闭 Deadlock**。
+2. 在 WardenGG 启动器选择 **Deadlock** 点击 **Launch / Inject**，等待提示 **"Waiting for Deadlock window..."** 后从 Steam 启动游戏。
+3. 进入 **Hideout（藏身处）** 或 **Hero Sandbox（英雄沙盒）**，按 **`INSERT`** 键开关 WGG 10 标签菜单。
+4. 在 **高级 > 外观与语言** 可直接将菜单切换为 **`简体中文`**，挑选 `Legit (Base)` / `Semi-Legit (Base)` / `Rage (Base)` 预设，并在 **全局 > 行为与输出 > 鼠标灵敏度与校准** 填入与游戏一致的灵敏度数值（保持自动换算 Counts 开启）。
+
+完整图文教程与问题排查请查看 [Deadlock 首次设置图文教程](zh/deadlock-setup.md)。
 
 ---
 
