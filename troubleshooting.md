@@ -4,7 +4,7 @@ These fixes apply to the **WardenGG Launcher** across **World of Warcraft**, **O
 
 > Looking for WoW-only issues? See [WoW Troubleshooting](wow-troubleshooting.md).
 >
-> Looking for Deadlock-specific checks (Steam Overlay `gameoverlayrenderer64.dll`, DX11 vs Vulkan, or sensitivity scaling)? See [Deadlock Troubleshooting](deadlock-settings.md#deadlock-troubleshooting-checklist).
+> Looking for Deadlock-specific checks (Steam Overlay, DX11 vs Vulkan, or sensitivity scaling)? See [Deadlock Troubleshooting](deadlock-settings.md#deadlock-troubleshooting-checklist).
 
 ---
 

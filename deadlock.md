@@ -13,8 +13,8 @@ Setup steps, sensitivity calibration, Steam Overlay requirements, and full 10-ta
 | --- | --- | --- |
 | Quick start | [First steps &amp; calibration](deadlock-setup.md) | Steam Overlay &amp; DX11 check, launcher flow, `INSERT` hotkey, `Legit/Semi-Legit/Rage (Base)` presets, Source 2 sensitivity calibration, Streamproof, and JSON export. |
 | Hero schemes | [Hero schemes &amp; Auto-Skills](deadlock-hero-schemes.md) | `Aim` (ballistics, 23 bone modes, anti-recoil), `Target Priority` (14 smart rule conditions), `Orb & Trigger` (Soul Orb Assist &amp; triggerbot), `Heroes & Skills` (44 meta auto-skill profiles), and `Alert` (Mid-Boss, Rejuv, enemy ults). |
-| Display &amp; Global | [Visuals, Minimap &amp; Behaviour](deadlock-display.md) | `Visuals` (physics VisCheck, skeletons, 56 hero portraits, cooldown strip), `World` (Midtown tactical minimap &amp; camp/Mid-Boss timers), `Behaviour` (5 presets, 11 motion algorithms, 6 firing policies), and `Driver & Output`. |
-| Advanced | [Settings, Appearance &amp; Troubleshooting](deadlock-settings.md) | `Settings` (Steam Overlay Hook check, Streamproof, OBS window privacy, VSync/FPS cap, profiles, JSON import/export) and `Appearance` (`English / Deutsch / 简体中文`, 4 skins, custom RGBA accent, menu sizing). |
+| Display &amp; Global | [Visuals, Minimap &amp; Behaviour](deadlock-display.md) | `Visuals` (physics VisCheck, skeletons, 56 hero portraits, cooldown strip), `World` (Midtown tactical minimap &amp; camp/Mid-Boss timers), and `Behaviour` (5 presets, 11 motion algorithms, 6 firing policies). |
+| Advanced | [Settings, Appearance &amp; Troubleshooting](deadlock-settings.md) | `Settings` (Streamproof, OBS window privacy, VSync/FPS cap, profiles, JSON import/export) and `Appearance` (`English / Deutsch / 简体中文`, 4 skins, custom RGBA accent, menu sizing). |
 
 ![WGG Deadlock External Aim menu showing ballistics, 23 bone modes, FOV settings, and search bar](assets/deadlock/01-aim.webp)
 
@@ -23,5 +23,5 @@ Setup steps, sensitivity calibration, Steam Overlay requirements, and full 10-ta
 Open a ticket in **#support** on Discord (or via **CN Hub** on the website dashboard for Chinese support) if you run into an issue. Include:
 
 1. Game (`Deadlock`) and your Windows build (`winver`).
-2. Whether Steam Overlay opens in Deadlock (`Shift + Tab`) and what **Steam Overlay Hook** displays under **Advanced > Settings**.
+2. Whether Steam Overlay opens in Deadlock (`Shift + Tab`) and whether Deadlock is running in **DX11** (`-vulkan` removed) and **Borderless Window** mode.
 3. Your active preset/profile and cropped screenshots without private account IDs or local file paths.

@@ -10,17 +10,17 @@ Follow these 5 steps before your first match. **WGG Deadlock External** runs fro
 
 ## Step 1: Configure Video Settings &amp; Enable Steam Overlay
 
-Unlike WoW and Overwatch 2, **WGG Deadlock External composites its menu and ESP through the Steam DX11 Present hook (`gameoverlayrenderer64.dll`)**. Before starting WGG for the first time:
+Before starting WGG for the first time, make sure Steam In-Game Overlay and DirectX 11 are enabled:
 
 1. **Keep Steam In-Game Overlay enabled:**
    - Open Steam > **Settings > In Game** and enable **Enable the Steam Overlay while in-game**.
    - In your Steam Library, right-click **Deadlock > Properties > General** and confirm **Enable the Steam Overlay while in-game** is turned **ON**.
-   - Keep **other** third-party overlays turned **OFF** (Discord Overlay, Nvidia App/GeForce Overlay, Xbox Game Bar, Medal.tv, RivaTuner/RTSS) so they do not conflict with the DX11 hook.
+   - Keep **other** third-party overlays turned **OFF** (Discord Overlay, Nvidia App/GeForce Overlay, Xbox Game Bar, Medal.tv, RivaTuner/RTSS) so they do not interfere with the in-game menu.
 2. **Verify DirectX 11 &amp; Borderless Window inside Deadlock:**
    - Open Deadlock Video Settings and set:
-     - **Renderer / Graphics API:** `DirectX 11 (DX11)` *(remove `-vulkan` from Steam Launch Options if present — Vulkan swapchains are not supported)*
+     - **Renderer / Graphics API:** `DirectX 11 (DX11)` *(remove `-vulkan` from Steam Launch Options if present — Vulkan is not supported)*
      - **Display Mode:** `Borderless Window`
-     - **V-Sync:** `OFF` (recommended for smooth overlay frame pacing)
+     - **V-Sync:** `OFF` (recommended for smooth display pacing)
    - Note your **Deadlock in-game Mouse Sensitivity** value so you can match it in Step 4.
    - Test that `Shift + Tab` opens the Steam Overlay cleanly, then **close Deadlock completely**.
 
@@ -64,15 +64,15 @@ Open **Global > Behaviour** and scroll to **Mouse Sensitivity &amp; Calibration*
 
 ---
 
-## Step 5: Verify Steam Overlay Hook, Streamproof &amp; Save
+## Step 5: Verify Overlay, Streamproof &amp; Save
 
 Open **Advanced > Settings** before queueing a live match:
 
-1. Check **Steam Overlay Hook** status: it should report **`Compositing via Steam DX11 Present`** once in-game. If you toggled Steam Overlay late or resized your monitor setup, click **Attach Steam Overlay Hook Now**.
+1. Confirm the menu and overlays display cleanly in Hideout or Hero Sandbox. If you enabled Steam Overlay late or changed monitor layout, make sure `Shift + Tab` opens Steam Overlay and restart Deadlock.
 2. Leave **Streamproof** enabled if recording or sharing screen; optionally toggle **Streamproof Game Window (Black in OBS)** for game-window capture privacy, and configure **VSync (DWM / Waitable)** or **FPS Cap (VSync Off)** (`30–360`).
 3. Click **Save** in the top header (or **Save Configuration Now** under **Advanced > Settings**). You can create named custom profiles and use **Export Config (.json)** / **Import Config (.json)** to back up or share configs.
 
-![Advanced Settings tab showing Streamproof, Steam Overlay Hook status, and JSON profile management](assets/deadlock/09-settings.webp)
+![Advanced Settings tab showing Streamproof controls, FPS cap, and JSON profile management](assets/deadlock/09-settings.webp)
 
 You are ready to play in Sandbox or live matches. Next, explore:
 

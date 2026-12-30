@@ -1,10 +1,10 @@
 # Visuals, Minimap &amp; Behaviour
 
-The **Display** and **Global** sidebar groups manage on-screen ESP overlays, the Midtown tactical minimap, motion curves, and driver transport status.
+The **Display** and **Global** sidebar groups manage on-screen ESP overlays, the Midtown tactical minimap, and motion/calibration behavior.
 
 ## Display &gt; Visuals
 
-**Display > Visuals** controls physics-aware ESP rendering over Steam DX11 Present:
+**Display > Visuals** configures physics-aware ESP overlays:
 
 - **Player &amp; General ESP:** **Master ESP Overlay**, **Physics VisCheck (Blue/Red Boxes)**, **Show Dormant Entities**, **Player Bounding Boxes**, **Use Corner Box Style**, **Entity Skeletons (Players &amp; Troopers)**, **Hero &amp; Player Labels**, **Hero Portraits** (56 hero icons), **Vertical Health Bars**, and **Ability Cooldown Strip**.
 - **World Units &amp; Troopers:** toggle **Bosses &amp; Guardians**, **Neutral Camps**, **Soul Orbs**, **Soul &amp; Rune Pickups**, **Lane Troopers**, and **Allied Troopers (Green Boxes)**.
@@ -31,7 +31,3 @@ The **Display** and **Global** sidebar groups manage on-screen ESP overlays, the
 - **Mouse Sensitivity &amp; Calibration:** enter **In-Game Sensitivity** to match Deadlock and keep **Derive Counts from Sensitivity (`2604.52 / sens`)** enabled so pitch/yaw movement counts scale accurately across all heroes.
 
 ![Global Behaviour tab with sensitivity calibration, 5 behavior presets, and 11 motion algorithms](assets/deadlock/08-behaviour.webp)
-
-## Global &gt; Driver &amp; Output
-
-**Global > Driver &amp; Output** shows the **`WGG_Driver Named-Pipe Transport`** connection and target process status (`deadlock.exe` PID detection). Use **Connect WGG_Driver Pipe** if troubleshooting an interrupted session without closing the game.

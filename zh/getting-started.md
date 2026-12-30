@@ -60,7 +60,7 @@ reg add HKLM\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEn
 2. 进入 UEFI/BIOS 设置。
 3. 找到并禁用 **安全启动** (Secure Boot)。
 
-> 启动前请关闭第三方游戏覆盖层（Nvidia Overlay、Xbox Game Bar、Discord 覆盖层、Medal.tv、RTSS）。**如果游玩 Deadlock，请务必保持 Steam 游戏内覆盖层开启**（WGG Deadlock 依赖 Steam DX11 渲染 Hook）。
+> 启动前请关闭第三方游戏覆盖层（Nvidia Overlay、Xbox Game Bar、Discord 覆盖层、Medal.tv、RTSS）。**如果游玩 Deadlock，请务必保持 Steam 游戏内覆盖层开启**。
 
 完成以上所有步骤后，进入安装与启动环节。
 

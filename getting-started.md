@@ -60,7 +60,7 @@ Run the Hyper-V script or `SystemChecker.exe` from Discord.
 2. Enter your UEFI/BIOS settings.
 3. Locate and disable **Secure Boot**.
 
-> Disable third-party overlays before launching (Nvidia Overlay, Xbox Game Bar, Discord Overlay, Medal.tv, RTSS). If playing **Deadlock**, keep **Steam In-Game Overlay enabled** because WGG Deadlock uses the Steam DX11 Present hook.
+> Disable third-party overlays before launching (Nvidia Overlay, Xbox Game Bar, Discord Overlay, Medal.tv, RTSS). If playing **Deadlock**, keep **Steam In-Game Overlay enabled**.
 
 Once all preparation steps above are complete, continue to installation and launch below.
 
@@ -132,5 +132,5 @@ Illustrated walkthrough with screenshots: [Deadlock First Steps](deadlock-setup.
 
 - Launcher-wide errors (Error 264, Driver Loading Failed, server connection): [Launcher Troubleshooting](troubleshooting.md).
 - World of Warcraft errors (Error 430, `wow.exe`, rotations, client versions): [WoW Troubleshooting](wow-troubleshooting.md).
-- Deadlock errors (Steam Overlay / DX11 hook, Pipe Status, sensitivity scaling): [Deadlock Settings &amp; Troubleshooting](deadlock-settings.md#deadlock-troubleshooting-checklist).
+- Deadlock errors (Steam Overlay, DX11, sensitivity scaling): [Deadlock Settings &amp; Troubleshooting](deadlock-settings.md#deadlock-troubleshooting-checklist).
 - Still stuck? Open a ticket in **#support** on Discord with your game, Windows version, and exact error message.

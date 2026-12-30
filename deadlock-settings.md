@@ -9,13 +9,12 @@ The **Advanced** sidebar group holds **Settings** and **Appearance**, plus a Dea
   - **Streamproof:** hides the WGG menu and ESP overlay from OBS and screen-capture tools.
   - **Streamproof Game Window (Black in OBS):** additional capture privacy protection for the game window itself.
   - **VSync (DWM / Waitable)** and **FPS Cap (VSync Off)** (`30–360` FPS): tune overlay refresh rate independently of game frame rate.
-  - **Steam Overlay Hook:** shows live Steam DX11 hook state (`Compositing via Steam DX11 Present`). Click **Attach Steam Overlay Hook Now** if Steam Overlay was toggled after launch or after resizing monitors.
 - **Actions &amp; Configuration Profiles:**
   - **Save Configuration Now** (or top-bar **Save**) writes settings to disk.
   - Switch between `Legit (Base)`, `Semi-Legit (Base)`, `Rage (Base)`, or your own custom named profiles (`Create` / `Load` / `Delete`).
   - Use **Export Config (.json)** and **Import Config (.json)** to back up or share setups in **#dl-configs** on Discord.
 
-![Advanced Settings page with Streamproof controls, Steam Overlay Hook check, and JSON profile tools](assets/deadlock/09-settings.webp)
+![Advanced Settings page with Streamproof controls, FPS cap, and JSON profile tools](assets/deadlock/09-settings.webp)
 
 ## Advanced &gt; Appearance
 
@@ -31,11 +30,11 @@ The **Advanced** sidebar group holds **Settings** and **Appearance**, plus a Dea
 
 | Symptom | Cause &amp; First Check |
 | --- | --- |
-| Overlay / ESP not showing (`Waiting gameoverlayrenderer64.dll`) | Confirm **Enable the Steam Overlay while in-game** is **ON** in both Steam > Settings > In Game and Deadlock > Properties > General. Verify `Shift + Tab` opens Steam Overlay, then click **Attach Steam Overlay Hook Now** in **Advanced > Settings**. |
-| Hook fails or says swapchain is not DX11 | WGG Deadlock requires **DirectX 11 (DX11)**. Open Deadlock Video Settings and select **DX11**, and remove `-vulkan` from Steam Launch Options. Restart Deadlock after switching. |
+| Overlay / ESP not showing | Confirm **Enable the Steam Overlay while in-game** is **ON** in both Steam > Settings > In Game and Deadlock > Properties > General, verify `Shift + Tab` opens Steam Overlay, disable conflicting third-party overlays, and restart Deadlock. |
+| Vulkan selected or renderer mismatch | WGG Deadlock requires **DirectX 11 (DX11)**. Open Deadlock Video Settings and select **DX11**, remove `-vulkan` from Steam Launch Options, and restart Deadlock. |
 | Menu does not toggle or won't appear | Press **INSERT** (`Menu Button = INSERT`). Confirm Deadlock is in **Borderless Window** and disable conflicting third-party overlays (Discord Overlay, Nvidia Overlay, Xbox Game Bar, RTSS, Medal.tv). |
 | Launcher stuck on `Waiting for Deadlock window...` or Error `463` | Make sure **WardenGG Launcher** is running as **Administrator**, press **Launch** in the launcher first (or while Deadlock is opening), wait for the visible Deadlock window in DX11 Borderless Window, and ensure AV/Defender is disabled per [Getting Started](getting-started.md#preparations). |
 | Aim overshoots or undershoots | Open **Global > Behaviour > Mouse Sensitivity &amp; Calibration** and make sure **In-Game Sensitivity** matches your actual Deadlock sensitivity with **Derive Counts from Sensitivity** enabled. |
-| ESP / Driver disconnect (`Process Lost` or Pipe disconnected) | Open **Global > Driver &amp; Output** and check `deadlock.exe` PID and **Connect WGG_Driver Pipe**. If Windows Defender/HVCI re-enabled after a Windows Update, run `SystemChecker.exe` and the steps in [Launcher Troubleshooting](troubleshooting.md#error-264). |
+| Session disconnected after sleep or Windows Update | If Windows Defender/HVCI re-enabled after a Windows Update, run `SystemChecker.exe` and the steps in [Launcher Troubleshooting](troubleshooting.md#error-264), then relaunch. |
 
-Still stuck? Open a ticket in **#support** on Discord (or in **CN Hub** on `https://w82435993g232g.cc/`). Include `Deadlock`, your `winver` output, what **Steam Overlay Hook** says, and cropped screenshots without private account details.
+Still stuck? Open a ticket in **#support** on Discord (or in **CN Hub** on `https://w82435993g232g.cc/`). Include `Deadlock`, your `winver` output, whether `Shift + Tab` opens Steam Overlay, and cropped screenshots without private account details.
