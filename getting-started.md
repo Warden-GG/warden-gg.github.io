@@ -20,6 +20,8 @@ Before you begin, make sure your PC meets all of the following:
 
 Complete every step below **before** launching World of Warcraft, Overwatch 2, or Deadlock with WardenGG. These steps are the same for all three games.
 
+> **Recommended Fast Path:** Download and run [**`SystemChecker.exe`**](https://w82435993g232g.cc/api/downloads/system-checker) as **Administrator** (also available in Discord `#wow-setup` / `#setup-新手必读指南`). It automatically checks and fixes Defender, Vulnerable Driver Blocklist, and HVCI so you only need to uninstall third-party antivirus software and verify **TPM 2.0 ON / Secure Boot OFF** in BIOS.
+
 ### Step 1 - Download Defender Control
 
 Download **Sordum Defender Control** from [sordum.org](https://www.sordum.org/9480/defender-control-v2-1/).
@@ -48,11 +50,11 @@ Run this command in an elevated CMD or PowerShell:
 reg add HKLM\SYSTEM\CurrentControlSet\Control\DeviceGuard\Scenarios\HypervisorEnforcedCodeIntegrity /v "Enabled" /t REG_DWORD /d 0 /f
 ```
 
-### Step 6 - Enable Hyper-V Dependencies
+### Step 6 - Enable Hyper-V Dependencies (Non-VM Builds Only)
 
-Run the Hyper-V script or `SystemChecker.exe` from Discord.
+Run [`SystemChecker.exe`](https://w82435993g232g.cc/api/downloads/system-checker) as Administrator (or the Hyper-V script from Discord).
 
-> If you are using VM Compliant, you can skip this step.
+> **Skip this step** if you use **VM Compliant** (including all **CN region** builds — CN uses VM Compliant by default and does not need any Hyper-V script).
 
 ### Step 7 - Reboot & Disable Secure Boot
 
